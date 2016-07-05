@@ -1,6 +1,6 @@
 # Welcome to the ShinKai wiki!
 
-* **How to controle player?**<br />
+* **How to control player?**<br />
 Move[↑][↓][←][→]<br />
 Pause[SPACE]<br />
 
